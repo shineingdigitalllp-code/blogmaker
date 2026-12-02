@@ -1,0 +1,10 @@
+.git
+.env*
+__pycache__
+*.pyc
+.venv
+*.log
+*.zip
+database/*
+!database/schema.sql
+!database/init.php
